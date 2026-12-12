@@ -1,0 +1,12 @@
+{
+  "name": "safeswap-check",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Paste a Solana token before you buy. Plain-language safety verdict from live CoinGecko onchain data.",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs && node --check src/checker.mjs && node --check src/coingecko.mjs && node --check src/demo-data.mjs && node --check public/app.js"
+  },
+  "engines": { "node": ">=20.12" }
+}

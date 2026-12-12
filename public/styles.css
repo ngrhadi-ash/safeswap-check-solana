@@ -1,0 +1,56 @@
+:root{--bg:#f6f8f7;--card:#fff;--ink:#14201a;--muted:#5b6b62;--line:#dde6e0;--green:#0e7a3d;--green-bg:#e5f5ec;--amber:#9a6200;--amber-bg:#fdf3dd;--red:#b3261e;--red-bg:#fdecea;--accent:#0e7a3d}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0}
+.brand{font-weight:800;font-size:1.1rem}
+.shield{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--green);color:#fff;margin-right:6px}
+.top-right{display:flex;gap:10px;align-items:center}
+.badge{font-size:.8rem;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--green-bg);color:var(--green)}
+.badge.demo{background:var(--amber-bg);color:var(--amber)}
+.lang{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit;font-size:.85rem}
+main{max-width:760px;margin:0 auto;padding:28px 18px 10px}
+h1{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.15;margin:.2em 0}
+.sub{color:var(--muted);font-size:1.05rem}
+.check-box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:22px 0 8px;box-shadow:0 4px 18px rgba(20,32,26,.05)}
+.check-box label{font-weight:700;display:block;margin-bottom:8px}
+.row{display:flex;gap:10px}
+.row input{flex:1;min-width:0;padding:14px;border:2px solid var(--line);border-radius:12px;font:inherit}
+.row input:focus{outline:3px solid #bfe6cf;border-color:var(--green)}
+.row button{background:var(--green);color:#fff;border:0;border-radius:12px;padding:14px 20px;font:inherit;font-weight:800;cursor:pointer}
+.row button:disabled{opacity:.55;cursor:wait}
+.examples{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:.9rem}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}
+.status{min-height:1.4em;color:var(--muted)}
+.status.error{color:var(--red);font-weight:600}
+.verdict{border-radius:18px;padding:22px;margin:16px 0;border:2px solid}
+.verdict.safer{background:var(--green-bg);border-color:var(--green)}
+.verdict.caution{background:var(--amber-bg);border-color:#d9a400}
+.verdict.avoid{background:var(--red-bg);border-color:var(--red)}
+.verdict-head{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
+.token-name{font-size:1.25rem;font-weight:800}
+.mint{font-size:.78rem;color:var(--muted);word-break:break-all}
+.big-verdict{font-size:clamp(1.8rem,6vw,2.6rem);font-weight:900;line-height:1.1}
+.safer .big-verdict{color:var(--green)}.caution .big-verdict{color:var(--amber)}.avoid .big-verdict{color:var(--red)}
+.score{text-align:center;background:#fff;border-radius:14px;padding:10px 18px;border:1px solid var(--line)}
+.score b{font-size:2rem;display:block;line-height:1}
+.score span{font-size:.75rem;color:var(--muted)}
+.reasons{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+.reasons li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px 12px 42px;position:relative}
+.reasons li::before{position:absolute;left:14px;top:12px;font-weight:900}
+.reasons li.good::before{content:"✓";color:var(--green)}
+.reasons li.bad::before{content:"!";color:var(--red)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:16px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.card span{display:block;color:var(--muted);font-size:.82rem}
+.card b{font-size:1.15rem}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:16px 0}
+.panel h2{margin-top:0;font-size:1.15rem}
+.checklist{padding-left:1.2em}
+.sources{color:var(--muted);font-size:.82rem;word-break:break-word}
+a{color:var(--green)}
+.history ul{list-style:none;padding:0;display:grid;gap:8px}
+.history button{width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font:inherit;cursor:pointer;display:flex;justify-content:space-between}
+.how{color:var(--muted)}
+footer{max-width:760px;margin:0 auto;padding:18px;color:var(--muted);font-size:.9rem}
+.fine{font-size:.82rem}
+@media(max-width:560px){.row{flex-direction:column}.row button{width:100%}}

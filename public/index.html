@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SafeSwap Check — Is this Solana token safe to buy?</title>
+<meta name="description" content="Paste a Solana token address before you buy. Get a plain-language verdict: safer, caution, or avoid.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="shield" aria-hidden="true">✓</span> SafeSwap Check</div>
+  <div class="top-right">
+    <span id="mode-badge" class="badge">…</span>
+    <button id="lang-toggle" class="lang" type="button" aria-label="Switch language">Bahasa Indonesia</button>
+  </div>
+</header>
+
+<main>
+  <h1 data-i18n="title">Before you buy, check the token.</h1>
+  <p class="sub" data-i18n="subtitle">Paste a Solana token address. We check its pools, holders and creator powers, then explain the risk in plain words. No wallet connection, no trading.</p>
+
+  <form id="check-form" class="check-box">
+    <label for="token-input" data-i18n="inputLabel">Token mint address or ticker</label>
+    <div class="row">
+      <input id="token-input" name="token" type="text" autocomplete="off" spellcheck="false"
+             placeholder="e.g. DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 or BONK" required>
+      <button id="check-btn" type="submit" data-i18n="checkBtn">Check token</button>
+    </div>
+    <div class="examples">
+      <span data-i18n="tryLabel">Try:</span>
+      <button type="button" class="chip" data-example="BONK">BONK</button>
+      <button type="button" class="chip" data-example="STEADY" data-demo-only>Demo: safer</button>
+      <button type="button" class="chip" data-example="HYPE" data-demo-only>Demo: caution</button>
+      <button type="button" class="chip" data-example="MOON1000" data-demo-only>Demo: avoid</button>
+    </div>
+  </form>
+
+  <p id="status" class="status" role="status" aria-live="polite"></p>
+  <section id="result" hidden></section>
+
+  <section id="history-box" class="history" hidden>
+    <h2 data-i18n="historyTitle">Your recent checks</h2>
+    <ul id="history-list"></ul>
+  </section>
+
+  <section class="how">
+    <h2 data-i18n="howTitle">How the score works</h2>
+    <p data-i18n="howText">The safety score (0–100) is our own simple calculation from live CoinGecko data: money in pools, pool age, trading activity, buy/sell balance, holder concentration, and whether the creator can still mint or freeze tokens. It is a warning light, not a guarantee. A high score never means a token cannot fall.</p>
+  </section>
+</main>
+
+<footer>
+  <p><span data-i18n="attribution">Token and pool data by</span> <a href="https://www.coingecko.com" rel="noopener">CoinGecko</a> · Solana onchain data</p>
+  <p class="fine" data-i18n="finePrint">SafeSwap Check never connects to your wallet and cannot trade for you. This is not financial advice.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
